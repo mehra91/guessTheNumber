@@ -1,0 +1,154 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html, body{
+height:100% ;
+width: 100%;
+}
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+background-color: #212121;
+color: white;
+display: flex;
+flex-direction: column;
+justify-content: center;  
+align-items: center;
+height: 100vh;
+width: 100vw;
+}
+
+#mainContainer{
+    
+    flex-direction: column;
+    justify-content: center;  
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    display: none;
+    padding-bottom: 30px;
+    
+}
+.card{
+      width:min(540px,92vw);
+      background: rgba(255,255,255,0.03);
+      padding:2.5rem;
+      border-radius:16px;
+      box-shadow:0 8px 30px rgba(2,6,23,0.6);
+      text-align:center;
+      backdrop-filter: blur(6px);
+    }
+#beforeShowH1{
+        font-size:2rem;
+      margin-bottom:1.5rem;
+      letter-spacing:0.6px;
+}
+.btn{
+     
+      display: inline-block;
+      font-size:1rem;
+      border-radius:10px;
+      border:0;
+      cursor:pointer;
+ 
+      color:white;
+     
+      
+    }
+.btn:hover{
+      
+      box-shadow: 0 12px 24px rgba(5,150,105,0.3);
+    }
+ .btn:active{
+      transform: scale(0.96);
+      box-shadow: 0 6px 18px rgba(5,150,105,0.18);
+    }
+   
+
+#container{
+      background-color:  #313131;
+      height: 200px;
+      width: 400px;
+        border-radius: 10px;   
+        box-shadow: 0 0 10px black;
+        display: flex;
+        flex-direction: column;
+         padding: 20px;   
+        align-items: center;
+        text-align: center;
+        margin-top: 10px;
+        
+
+}
+
+#afterShowH1{
+    font-size:30px;
+
+}
+#divPara{
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+
+}
+#input{
+    height: 30px;
+    width: 300px;
+    border-radius: 5px;
+    border: none;
+    padding: 5px;
+    font-size: 16px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#buttonsContainer{
+    display: flex;
+     
+    width: 100%;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+
+   
+    align-items: center;
+ 
+}
+button{
+    height: 35px;
+    width: 100px;
+    border-radius: 5px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover{
+    background-color: #15961b;
+}
+button:active{
+    background-color: #0e5c0f;
+}
+#btn2{
+    background-color: #f44336;
+}
+#btn2:hover{
+    background-color: #d32f2f;
+}
+#btn2:active{
+    background-color: #9a0007;
+}
+
+ #totalChances{
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+
+}
